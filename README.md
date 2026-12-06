@@ -56,7 +56,10 @@
 
 ## 📜 Training & Certifications
 
-- 🎓 **KSPO 2026 체육인재양성 스포츠 영상분석 전문과정 수료 (54H)** (국민체육진흥공단, 2026.11) · [📜 Certificate](https://github.com/leejunhyeong-02/KSPO-Sports-Video-Analysis/blob/main/docs/%EC%8A%A4%ED%8F%AC%EC%B8%A0%EC%98%81%EC%83%81%EB%B6%84%EC%84%9D_%EA%B5%90%EC%9C%A1%EC%88%98%EB%A3%8C%EC%A6%9D.pdf)
+- 🎓 **KSPO 2026 체육인재양성 스포츠 영상분석 전문과정 수료 (54H)** (국민체육진흥공단, 2026.10 – 2026.11) · [📜 Certificate](https://github.com/leejunhyeong-02/KSPO-Sports-Video-Analysis/blob/main/docs/%EC%8A%A4%ED%8F%AC%EC%B8%A0%EC%98%81%EC%83%81%EB%B6%84%EC%84%9D_%EA%B5%90%EC%9C%A1%EC%88%98%EB%A3%8C%EC%A6%9D.pdf)
+- 🚀 **LG Aimers 9기 (AI 해커톤 수료)** (LG AI Research, 2026.07 – 2026.10) · [📁 Repository](https://github.com/leejunhyeong-02/lg-aimers-main)
+- 📊 **데이터분석 준전문가 (ADsP)** (한국데이터산업진흥원 KDATA, 2026.06)
+- 🤖 **Google AI Essentials** (Google via Coursera, 2025.09) · [🔗 Verify](https://coursera.org/verify/3V4EBY0FK37W)
 
 ---
 
