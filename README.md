@@ -54,6 +54,12 @@
 
 ---
 
+## 📜 Training & Certifications
+
+- 🎓 **KSPO 2026 체육인재양성 스포츠 영상분석 전문과정 수료 (54H)** (국민체육진흥공단, 2026.11) · [📜 Certificate](https://github.com/leejunhyeong-02/KSPO-Sports-Video-Analysis/blob/main/docs/%EC%8A%A4%ED%8F%AC%EC%B8%A0%EC%98%81%EC%83%81%EB%B6%84%EC%84%9D_%EA%B5%90%EC%9C%A1%EC%88%98%EB%A3%8C%EC%A6%9D.pdf)
+
+---
+
 ## 🛠️ Tech Stack
 
 ### AI & Computer Vision
@@ -82,7 +88,7 @@
 | ⚾ **[kbo-checkswing-detection](https://github.com/leejunhyeong-02/kbo-checkswing-detection)** | Real-time KBO check-swing automated adjudication system · [🎨 Poster](https://github.com/leejunhyeong-02/kbo-checkswing-detection/blob/main/assets/KBO_%EC%B2%B4%ED%81%AC%EC%8A%A4%EC%9C%99_%EC%A1%B8%EC%97%85%EC%9E%91%ED%92%88_%ED%8F%AC%EC%8A%A4%ED%84%B0.pdf) | `YOLO11`, `OpenCV`, `Python` | 📄 KCI Published (1st Author) |
 | 🏃‍♂️ **[KSPO-Sports-Video-Analysis](https://github.com/leejunhyeong-02/KSPO-Sports-Video-Analysis)** | 2D/3D markerless motion analysis, biomechanics & sports vision archive | `OpenCap`, `OpenSim`, `Visual3D`, `Python` | 🎓 9-Week Completed |
 | ⚡ **[building-energy-ood-hybrid](https://github.com/leejunhyeong-02/building-energy-ood-hybrid)** | CI-CM hybrid time-series forecasting model for energy OOD | `Time-Series`, `OOD`, `PyTorch` | 📄 KICS 2026 Published |
-| 📚 **[Paper-Review](https://github.com/leejunhyeong-02/Paper-Review)** | VLM, 3D Vision papers and causal inference seminar archive | `VLM`, `3D Vision`, `Causal Inference` | 🔄 Actively Updating |
+| 📚 **[Paper-Review](https://github.com/leejunhyeong-02/Paper-Review)** | Deep CNN, VLM, 3D Vision papers & causal inference seminar archive | `CNN`, `VLM`, `3D Vision`, `Causality` | 🔄 Actively Updating |
 | 📊 **[lg-aimers-main](https://github.com/leejunhyeong-02/lg-aimers-main)** | Tabular imbalanced data forecasting ensemble pipeline | `Tabular ML`, `Ensemble` | 🚀 Top 22.7% (248/1,090 Teams) |
 
 
